@@ -1,0 +1,11 @@
+{
+  "name": "llm-application-dev",
+  "displayName": "Llm Application Dev",
+  "version": "2.0.15",
+  "description": "LLM application development with LangGraph, RAG systems, vector search, and AI agent architectures for Claude and GPT models",
+  "author": {
+    "name": "Seth Hobson",
+    "email": "seth@major7apps.com"
+  },
+  "license": "MIT"
+}
